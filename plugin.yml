@@ -1,0 +1,8 @@
+name: TntCompress
+version: 3.5
+main: me.havenmc.tntcompress.Core
+
+commands:
+    tntcompress:
+      description: Compress all of your TNT into one!
+      aliases: [tntc]
